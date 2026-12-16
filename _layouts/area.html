@@ -1,0 +1,51 @@
+---
+layout: base
+---
+{%- assign areas = site.areas | sort: "order" -%}
+{%- assign services = site.services | sort: "order" -%}
+{% include page-hero.html %}
+
+<section class="page-body">
+  <div class="wrap page-grid">
+    <article class="prose">
+      {{ content }}
+    </article>
+    {% include page-aside.html %}
+  </div>
+</section>
+
+<section class="related" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">SERVICES IN {{ page.title | upcase }}</span>
+      <h2 id="services-title">What we can do for your {{ page.title }} business</h2>
+    </div>
+    <div class="link-grid">
+      {%- for s in services %}
+      <a class="link-card reveal" href="{{ s.url | relative_url }}">
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.summary }}</p>
+        <span class="more">Learn more →</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="areas" aria-labelledby="nearby-title">
+  <div class="wrap areas-inner reveal">
+    <div>
+      <span class="eyebrow-mono eyebrow-sm">NEARBY</span>
+      <h2 id="nearby-title">Other cities we serve</h2>
+      <p>The same team and the same process, wherever you are in Dallas-Fort Worth.</p>
+    </div>
+    <ul class="area-chips">
+      {%- for a in areas %}{% unless a.url == page.url %}
+      <li><a href="{{ a.url | relative_url }}">{% include icon.html name="pin" %}{{ a.title }}, TX</a></li>
+      {%- endunless %}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include page-faq.html heading=page.faq_heading %}
+{% include contact.html %}

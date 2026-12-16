@@ -1,0 +1,12 @@
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    {% include breadcrumbs.html %}
+    <span class="eyebrow-mono">{{ page.eyebrow }}</span>
+    <h1 id="page-title">{{ page.h1 }}</h1>
+    <p class="lede">{{ page.lede }}</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary"{% if page.form_service %} data-service="{{ page.form_service | escape }}"{% endif %}>Get a Free Consultation</a>
+      <a href="tel:{{ site.business.phone }}" class="btn btn-ghost">Call or text {{ site.business.phone_display }}</a>
+    </div>
+  </div>
+</section>

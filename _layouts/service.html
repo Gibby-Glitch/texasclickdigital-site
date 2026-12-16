@@ -1,0 +1,70 @@
+---
+layout: base
+---
+{%- assign areas = site.areas | sort: "order" -%}
+{%- assign services = site.services | sort: "order" -%}
+{% include page-hero.html %}
+
+<section class="page-body">
+  <div class="wrap page-grid">
+    <article class="prose">
+      {{ content }}
+    </article>
+    {% include page-aside.html %}
+  </div>
+</section>
+
+{%- if page.included %}
+<section class="page-included" aria-labelledby="included-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">WHAT'S INCLUDED</span>
+      <h2 id="included-title">{{ page.included_heading | default: "What you get" }}</h2>
+    </div>
+    <div class="ai-grid">
+      {%- for item in page.included %}
+      <article class="ai-card reveal">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="areas" aria-labelledby="served-title">
+  <div class="wrap areas-inner reveal">
+    <div>
+      <span class="eyebrow-mono eyebrow-sm">SERVICE AREA</span>
+      <h2 id="served-title">{{ page.title }} across North Texas</h2>
+      <p>Based in {{ site.business.city }} and working with businesses throughout Dallas-Fort Worth. Pick your city to see how we help businesses there.</p>
+    </div>
+    <ul class="area-chips">
+      {%- for a in areas %}
+      <li><a href="{{ a.url | relative_url }}">{% include icon.html name="pin" %}{{ a.title }}, TX</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="related" aria-labelledby="related-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">MORE SERVICES</span>
+      <h2 id="related-title">Everything under one roof</h2>
+    </div>
+    <div class="link-grid">
+      {%- for s in services %}{% unless s.url == page.url %}
+      <a class="link-card reveal" href="{{ s.url | relative_url }}">
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.summary }}</p>
+        <span class="more">Learn more →</span>
+      </a>
+      {%- endunless %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include page-faq.html heading=page.faq_heading %}
+{% include contact.html %}

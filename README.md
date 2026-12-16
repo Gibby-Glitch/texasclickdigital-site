@@ -9,6 +9,10 @@ Built with Jekyll and published by GitHub Pages at https://www.texasclickdigital
 - `_data/ai.yml`: the AI & automation cards.
 - `_data/faq.yml`: the FAQ (also used for Google FAQ structured data).
 - `_data/testimonials.yml`: client reviews.
+- `_services/`: one file per service page (for example `/services/web-design/`). Front matter holds the title, search description, "what's included" cards, and FAQ; the text below it is the page body.
+- `_areas/`: one file per city page (for example `/areas/lewisville-tx/`). Add a city by copying one of these files; it then shows up in the footer, menus, sitemap, and `llms.txt` automatically. Keep its `title` the same as the city name in `_config.yml` so the homepage links to it.
+- `services/index.html` and `areas/index.html`: the overview pages that list every service and city.
+- `_layouts/`: page templates for the service and city pages.
 - `_includes/`: one file per page section.
 - `assets/css/style.css`: all styling.
 

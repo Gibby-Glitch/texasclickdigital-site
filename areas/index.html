@@ -1,0 +1,33 @@
+---
+layout: base
+title: Service Areas
+permalink: /areas/
+seo_title: "Service Areas Across Dallas-Fort Worth | Texas Click Digital"
+seo_description: "Texas Click Digital is based in Denton and builds websites, local SEO, marketing, and AI automation for businesses in Lewisville, Flower Mound, Frisco, McKinney, Plano, Dallas, and Fort Worth."
+eyebrow: SERVICE AREAS
+h1: "Web design, SEO and AI automation across Dallas-Fort Worth"
+lede: "We're based in Denton and work with small businesses throughout North Texas. Every city is a little different, from college-town Denton to fast-growing Frisco to Fort Worth's own distinct market. Pick yours to see how we help businesses there."
+---
+{%- assign areas = site.areas | sort: "order" -%}
+{% include page-hero.html %}
+
+<section class="related" aria-labelledby="all-areas-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">CITIES WE SERVE</span>
+      <h2 id="all-areas-title">Find your city</h2>
+      <p>Don't see your city? We work with businesses all over the Metroplex. <a href="#contact">Get in touch</a> and we'll reply within one business day.</p>
+    </div>
+    <div class="link-grid">
+      {%- for a in areas %}
+      <a class="link-card reveal" href="{{ a.url | relative_url }}">
+        <h3>{{ a.title }}, TX</h3>
+        <p>{{ a.summary }}</p>
+        <span class="more">See {{ a.title }} services →</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include contact.html %}
