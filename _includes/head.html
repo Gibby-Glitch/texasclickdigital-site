@@ -5,6 +5,7 @@
 {%- assign og_image = '/assets/img/og-image.jpg' | absolute_url -%}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js')</script>
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description }}">
 {%- if page.noindex %}
@@ -42,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 {%- unless page.noindex %}
 <!-- Structured data: tells Google and AI assistants who we are, where we work, what we offer, and answers common questions -->

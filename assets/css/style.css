@@ -42,8 +42,8 @@ h1,h2,h3{font-family:var(--display); line-height:1.05; letter-spacing:-0.01em; t
   color:var(--gold); font-weight:600;
 }
 @media (prefers-reduced-motion: no-preference){
-  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
-  .reveal.in{ opacity:1; transform:translateY(0); }
+  .js .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+  .js .reveal.in{ opacity:1; transform:translateY(0); }
 }
 
 .site-header{
