@@ -1,0 +1,49 @@
+---
+layout: base
+title: Services
+permalink: /services/
+seo_title: "Web Design, SEO & AI Services in Denton, TX | Texas Click Digital"
+seo_description: "Every Texas Click Digital service in one place: web design, local SEO, digital marketing, AI automation, social media, apps, video, and branding for Denton and Dallas-Fort Worth small businesses."
+eyebrow: OUR SERVICES
+h1: "Websites, marketing and AI services for DFW small businesses"
+lede: "One Denton-based team for your website, local search, marketing, and automation. Pick a service to see what's included, or book a free consultation and we'll tell you plainly where to start."
+---
+{%- assign services = site.services | sort: "order" -%}
+{%- assign areas = site.areas | sort: "order" -%}
+{% include page-hero.html %}
+
+<section class="related" aria-labelledby="all-services-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">WHAT WE DO</span>
+      <h2 id="all-services-title">Everything your business needs online</h2>
+      <p>Most agencies hand you off between departments. We keep the same team on your website, marketing, and automation, from strategy through launch and beyond.</p>
+    </div>
+    <div class="link-grid">
+      {%- for s in services %}
+      <a class="link-card reveal" href="{{ s.url | relative_url }}">
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.summary }}</p>
+        <span class="more">Learn more →</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="areas" aria-labelledby="hub-areas-title">
+  <div class="wrap areas-inner reveal">
+    <div>
+      <span class="eyebrow-mono eyebrow-sm">SERVICE AREA</span>
+      <h2 id="hub-areas-title">Serving businesses across North Texas</h2>
+      <p>Based in {{ site.business.city }} and working with businesses throughout Dallas-Fort Worth.</p>
+    </div>
+    <ul class="area-chips">
+      {%- for a in areas %}
+      <li><a href="{{ a.url | relative_url }}">{% include icon.html name="pin" %}{{ a.title }}, TX</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include contact.html %}

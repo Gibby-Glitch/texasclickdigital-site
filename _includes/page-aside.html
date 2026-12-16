@@ -1,0 +1,13 @@
+<aside class="page-aside">
+  <div class="aside-card">
+    <span class="eyebrow-mono eyebrow-sm">WHY TEXAS CLICK DIGITAL</span>
+    <ul class="aside-list">
+      <li>{% include icon.html name="check" %} Flat-price quote before any work starts</li>
+      <li>{% include icon.html name="check" %} Reply within one business day</li>
+      <li>{% include icon.html name="check" %} One team from strategy through launch and support</li>
+      <li>{% include icon.html name="pin" %} Based in {{ site.business.city }}, serving all of DFW</li>
+    </ul>
+    <a href="#contact" class="btn btn-primary"{% if page.form_service %} data-service="{{ page.form_service | escape }}"{% endif %}>Get a Free Consultation</a>
+    <a href="tel:{{ site.business.phone }}" class="aside-phone">{% include icon.html name="phone" %}{{ site.business.phone_display }}</a>
+  </div>
+</aside>

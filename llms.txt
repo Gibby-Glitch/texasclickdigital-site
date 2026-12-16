@@ -16,6 +16,14 @@ permalink: /llms.txt
 
 {% for s in site.data.ai %}- **{{ s.title }}**: {{ s.text }}
 {% endfor %}
+## Service pages
+
+{% assign services = site.services | sort: "order" %}{% for s in services %}- [{{ s.title }}]({{ s.url | absolute_url }}): {{ s.summary }}
+{% endfor %}
+## Service areas
+
+{% assign areas = site.areas | sort: "order" %}{% for a in areas %}- [{{ a.title }}, TX]({{ a.url | absolute_url }}): {{ a.summary }}
+{% endfor %}
 ## How we work
 
 - Discovery call, then a clear scope and a flat price before any work starts.

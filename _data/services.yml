@@ -1,21 +1,29 @@
+# Service cards in the homepage carousel. url links each card to its own service page in _services/.
 - icon: "🤖"
   title: AI & Automation
+  url: /services/ai-automation/
   text: Chat assistants, instant lead follow-up, and automated busywork that give your team hours back every week.
 - icon: "🖥️"
   title: Websites
+  url: /services/web-design/
   text: Fast, mobile-first sites built to convert visitors into calls, bookings, and sales.
 - icon: "📱"
   title: Apps
+  url: /services/app-development/
   text: Custom web and mobile apps designed around how your customers actually use them.
 - icon: "📈"
   title: Marketing
+  url: /services/digital-marketing/
   text: Search, ads, and email campaigns built to bring in leads you can measure.
 - icon: "💬"
   title: Social
+  url: /services/social-media-marketing/
   text: Content and management that keeps your business visible and on-brand every week.
 - icon: "🎬"
   title: Video
+  url: /services/video-production/
   text: Promo, product, and social video shot and edited to actually get watched.
 - icon: "🎨"
   title: Brand
+  url: /services/branding/
   text: Logos, guidelines, and visual identity that make your business instantly recognizable.

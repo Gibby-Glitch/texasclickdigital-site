@@ -3,11 +3,12 @@
     <div>
       <span class="eyebrow-mono eyebrow-sm">SERVICE AREA</span>
       <h2 id="areas-title">Proudly serving North Texas</h2>
-      <p>Web design, marketing, and AI automation for businesses across the Dallas-Fort Worth Metroplex.</p>
+      <p>Web design, marketing, and AI automation for businesses across the Dallas-Fort Worth Metroplex. Choose your city, or <a href="{{ '/areas/' | relative_url }}" class="text-link">see every area we serve</a>.</p>
     </div>
     <ul class="area-chips">
       {%- for area in site.business.areas %}
-      <li>{% include icon.html name="pin" %}{{ area }}, TX</li>
+      {%- assign area_page = site.areas | where: "title", area | first %}
+      <li>{% if area_page %}<a href="{{ area_page.url | relative_url }}">{% include icon.html name="pin" %}{{ area }}, TX</a>{% else %}{% include icon.html name="pin" %}{{ area }}, TX{% endif %}</li>
       {%- endfor %}
     </ul>
   </div>

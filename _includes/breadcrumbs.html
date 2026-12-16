@@ -1,0 +1,12 @@
+{%- comment -%} Visible breadcrumb trail. The matching BreadcrumbList structured data is built in head.html. {%- endcomment -%}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {%- if page.collection == "services" %}
+    <li><a href="{{ '/services/' | relative_url }}">Services</a></li>
+    {%- elsif page.collection == "areas" %}
+    <li><a href="{{ '/areas/' | relative_url }}">Service Areas</a></li>
+    {%- endif %}
+    <li aria-current="page">{{ page.title }}</li>
+  </ol>
+</nav>

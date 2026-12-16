@@ -37,7 +37,7 @@
 
       <div class="orbit-track" id="orbitTrack">
         {%- for s in site.data.services %}
-        <div class="orbit-card{% if forloop.first %} orbit-card--ai{% endif %}"><div class="ico" aria-hidden="true">{{ s.icon }}</div><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div>
+        <div class="orbit-card{% if forloop.first %} orbit-card--ai{% endif %}"><div class="ico" aria-hidden="true">{{ s.icon }}</div><h3>{{ s.title }}</h3><p>{{ s.text }}</p>{% if s.url %}<a class="more" href="{{ s.url | relative_url }}">Learn more<span class="visually-hidden"> about {{ s.title }}</span> →</a>{% endif %}</div>
         {%- endfor %}
       </div>
 
@@ -45,5 +45,6 @@
     </div>
 
     <div class="orbit-dots" id="orbitDots"></div>
+    <p class="center-link"><a href="{{ '/services/' | relative_url }}" class="btn btn-ghost">See All Services</a></p>
   </div>
 </section>

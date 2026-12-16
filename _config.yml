@@ -30,6 +30,28 @@ business:
     - Dallas
     - Fort Worth
 
+# Service pages live in _services/ and city pages in _areas/. Each file becomes
+# its own page (for example /services/web-design/ and /areas/lewisville-tx/).
+collections:
+  services:
+    output: true
+    permalink: /services/:name/
+  areas:
+    output: true
+    permalink: /areas/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: services
+    values:
+      layout: service
+  - scope:
+      path: ""
+      type: areas
+    values:
+      layout: area
+
 # GitHub Pages builds this automatically with Jekyll. No extra setup needed.
 # Edit page sections in _includes/ and lists (services, FAQ, reviews) in _data/.
 exclude:

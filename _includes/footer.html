@@ -14,15 +14,25 @@
       <div>
         <h4>Services</h4>
         <ul>
-          <li><a href="{{ '/#ai' | relative_url }}">AI &amp; Automation</a></li>
-          <li><a href="{{ '/#services' | relative_url }}">Websites &amp; Apps</a></li>
-          <li><a href="{{ '/#services' | relative_url }}">Marketing &amp; Social</a></li>
-          <li><a href="{{ '/#services' | relative_url }}">Video &amp; Brand</a></li>
+          {%- assign footer_services = site.services | sort: "order" %}
+          {%- for s in footer_services %}
+          <li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div>
+        <h4>Service Areas</h4>
+        <ul>
+          {%- assign footer_areas = site.areas | sort: "order" %}
+          {%- for a in footer_areas %}
+          <li><a href="{{ a.url | relative_url }}">{{ a.title }}, TX</a></li>
+          {%- endfor %}
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
+          <li><a href="{{ '/services/' | relative_url }}">All Services</a></li>
           <li><a href="{{ '/#process' | relative_url }}">Process</a></li>
           <li><a href="{{ '/#reviews' | relative_url }}">Reviews</a></li>
           <li><a href="{{ '/#faq' | relative_url }}">FAQ</a></li>
