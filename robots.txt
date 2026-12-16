@@ -1,4 +1,9 @@
+---
+layout: null
+permalink: /robots.txt
+---
+# Search engines and AI assistants are welcome to read this site.
 User-agent: *
 Allow: /
 
-Sitemap: https://texasclickdigital.com/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

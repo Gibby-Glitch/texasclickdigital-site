@@ -1,0 +1,14 @@
+<section class="areas" aria-labelledby="areas-title">
+  <div class="wrap areas-inner reveal">
+    <div>
+      <span class="eyebrow-mono eyebrow-sm">SERVICE AREA</span>
+      <h2 id="areas-title">Proudly serving North Texas</h2>
+      <p>Web design, marketing, and AI automation for businesses across the Dallas-Fort Worth Metroplex.</p>
+    </div>
+    <ul class="area-chips">
+      {%- for area in site.business.areas %}
+      <li>{% include icon.html name="pin" %}{{ area }}, TX</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

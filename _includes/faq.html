@@ -1,0 +1,17 @@
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">FAQ</span>
+      <h2 id="faq-title">Questions we hear a lot</h2>
+      <p>Don't see yours? <a href="#contact">Ask us directly</a> and we'll reply within one business day.</p>
+    </div>
+    <div class="faq-list reveal">
+      {%- for item in site.data.faq %}
+      <details{% if forloop.first %} open{% endif %}>
+        <summary>{{ item.q }}</summary>
+        <p>{{ item.a }}</p>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

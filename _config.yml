@@ -1,7 +1,36 @@
 title: Texas Click Digital
 description: >-
-  Texas Click Digital handles the whole picture — websites, apps, marketing,
-  social, video, and brand — for businesses across the DFW Metroplex.
+  Websites, marketing, and practical AI automation for small businesses across
+  Dallas-Fort Worth. One Texas-based team from strategy through launch and support.
 
-# GitHub Pages builds this automatically with Jekyll — no extra setup needed.
-# Edit content in the _includes/ folder; this file just controls site-wide settings.
+# The live site is served at www (see the CNAME file). Canonical URLs, the sitemap
+# and social share tags are all built from this value.
+url: "https://www.texasclickdigital.com"
+baseurl: ""
+
+# Business details, used in the page text, footer and Google structured data.
+# Change them here once and they update everywhere.
+business:
+  legal_name: Texas Click Digital, LLC
+  phone: "+16822096587"
+  phone_display: "(682) 209-6587"
+  email: gibbytnt@gmail.com
+  # Keep the city the same everywhere; Google wants one consistent location.
+  city: Denton
+  region: TX
+  # Add your Denton ZIP code here (for example "76201") so Google shows your full area.
+  postal_code: ""
+  areas:
+    - Denton
+    - Lewisville
+    - Flower Mound
+    - Frisco
+    - McKinney
+    - Plano
+    - Dallas
+    - Fort Worth
+
+# GitHub Pages builds this automatically with Jekyll. No extra setup needed.
+# Edit page sections in _includes/ and lists (services, FAQ, reviews) in _data/.
+exclude:
+  - README.md

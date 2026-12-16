@@ -1,22 +1,46 @@
-<footer>
+<footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand"><img src="{{ '/assets/img/logo-icon.png' | relative_url }}" alt="Texas Click Digital logo"> TEXAS CLICK DIGITAL</div>
-        <p>Full-service digital agency based in Denton, TX, serving businesses across the DFW Metroplex.</p>
+        <div class="footer-brand">
+          <picture>
+            <source srcset="{{ '/assets/img/logo-icon-sm.webp' | relative_url }}" type="image/webp">
+            <img src="{{ '/assets/img/logo-icon-sm.png' | relative_url }}" alt="Texas Click Digital logo" width="108" height="96" loading="lazy" decoding="async">
+          </picture>
+          <span>Texas Click Digital</span>
+        </div>
+        <p>Websites, marketing, and AI automation for small businesses. Based in {{ site.business.city }}, {{ site.business.region }}, serving the DFW Metroplex.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="{{ '/#ai' | relative_url }}">AI &amp; Automation</a></li>
+          <li><a href="{{ '/#services' | relative_url }}">Websites &amp; Apps</a></li>
+          <li><a href="{{ '/#services' | relative_url }}">Marketing &amp; Social</a></li>
+          <li><a href="{{ '/#services' | relative_url }}">Video &amp; Brand</a></li>
+        </ul>
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li></ul>
+        <ul>
+          <li><a href="{{ '/#process' | relative_url }}">Process</a></li>
+          <li><a href="{{ '/#reviews' | relative_url }}">Reviews</a></li>
+          <li><a href="{{ '/#faq' | relative_url }}">FAQ</a></li>
+          <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
+        </ul>
       </div>
       <div>
         <h4>Contact</h4>
-        <ul><li><a href="tel:+16822096587">(682) 209-6587</a></li><li><a href="mailto:gibbytnt@gmail.com">gibbytnt@gmail.com</a></li></ul>
+        <ul>
+          <li><a href="tel:{{ site.business.phone }}">{{ site.business.phone_display }}</a></li>
+          <li><a href="mailto:{{ site.business.email }}">{{ site.business.email }}</a></li>
+          <li>{{ site.business.city }}, {{ site.business.region }}</li>
+        </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Texas Click Digital LLC. All rights reserved.</p>
-      <p>Denton, TX</p>
+      <p>© {{ site.time | date: "%Y" }} {{ site.business.legal_name | remove: "," }}. All rights reserved.</p>
+      <p>Serving {{ site.business.areas | join: " · " }}</p>
     </div>
   </div>
 </footer>

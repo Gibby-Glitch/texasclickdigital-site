@@ -1,0 +1,17 @@
+<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow-mono">CLIENT REVIEWS</span>
+      <h2 id="reviews-title">What our clients say</h2>
+    </div>
+    <div class="review-grid">
+      {%- for t in site.data.testimonials %}
+      <figure class="review-card reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote><p>“{{ t.quote }}”</p></blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">{{ t.name | slice: 0 }}</span><span><strong>{{ t.name }}</strong><em>{{ t.org }}</em></span></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

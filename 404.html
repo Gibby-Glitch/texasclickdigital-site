@@ -1,0 +1,30 @@
+---
+permalink: /404.html
+noindex: true
+seo_title: "Page not found | Texas Click Digital"
+seo_description: "That page doesn't exist. Head back to Texas Click Digital's homepage."
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include header.html %}
+<main id="main">
+  <section class="notfound">
+    <div class="wrap">
+      <span class="eyebrow-mono">404</span>
+      <h1>This page took a wrong turn</h1>
+      <p>The page you're looking for doesn't exist or has moved.</p>
+      <div class="hero-actions">
+        <a href="{{ '/' | relative_url }}" class="btn btn-primary">Back to Home</a>
+        <a href="{{ '/#contact' | relative_url }}" class="btn btn-ghost">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+</body>
+</html>

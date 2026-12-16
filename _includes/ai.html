@@ -1,0 +1,28 @@
+<section class="ai" id="ai" aria-labelledby="ai-title">
+  <div class="ai-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow-mono">AI &amp; AUTOMATION</span>
+      <h2 id="ai-title">Practical AI that gives you hours back</h2>
+      <p>No hype and no robots running your business. We find the repetitive work that slows you down, then set up AI tools that handle it, connected to the software you already use, with you in control.</p>
+    </div>
+    <div class="ai-grid">
+      {%- for item in site.data.ai %}
+      <article class="ai-card reveal">
+        <div class="ai-ico">{% include icon.html name=item.icon %}</div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+
+    <div class="ai-callout reveal">
+      <div>
+        <span class="eyebrow-mono eyebrow-sm">FREE AI CHECKUP</span>
+        <h3>Not sure where AI fits in your business?</h3>
+        <p>Tell us how a typical week goes. We'll show you which tasks can be automated, what it takes, and what it would cost, before you commit to anything.</p>
+      </div>
+      <a href="#contact" class="btn btn-primary" data-service="AI &amp; Automation">Book Your AI Checkup</a>
+    </div>
+  </div>
+</section>
