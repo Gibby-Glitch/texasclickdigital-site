@@ -15,15 +15,15 @@ business:
   phone: "+16822096587"
   phone_display: "(682) 209-6587"
   email: gibbytnt@gmail.com
-  # NOTE: the old site said Lewisville in some places and Denton in others.
-  # Google wants one consistent location. Set the right city and ZIP here.
-  city: Lewisville
+  # Keep the city the same everywhere; Google wants one consistent location.
+  city: Denton
   region: TX
-  postal_code: "75067"
+  # Add your Denton ZIP code here (for example "76201") so Google shows your full area.
+  postal_code: ""
   areas:
+    - Denton
     - Lewisville
     - Flower Mound
-    - Denton
     - Frisco
     - McKinney
     - Plano

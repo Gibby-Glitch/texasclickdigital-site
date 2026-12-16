@@ -1,6 +1,6 @@
 {%- assign b = site.business -%}
 {%- assign seo_title = page.seo_title | default: "Texas Click Digital | Web Design, Marketing & AI Automation for DFW Businesses" -%}
-{%- assign seo_description = page.seo_description | default: "Texas Click Digital builds websites, marketing, and practical AI automation for small businesses in Lewisville, Denton, Flower Mound, and across Dallas-Fort Worth. Flat-price quotes and replies within one business day." -%}
+{%- assign seo_description = page.seo_description | default: "Texas Click Digital builds websites, marketing, and practical AI automation for small businesses in Denton, Lewisville, Flower Mound, and across Dallas-Fort Worth. Flat-price quotes and replies within one business day." -%}
 {%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
 {%- assign og_image = '/assets/img/og-image.jpg' | absolute_url -%}
 <meta charset="UTF-8">
@@ -66,7 +66,9 @@
         "@type": "PostalAddress",
         "addressLocality": {{ b.city | jsonify }},
         "addressRegion": {{ b.region | jsonify }},
+        {%- if b.postal_code != "" and b.postal_code %}
         "postalCode": {{ b.postal_code | jsonify }},
+        {%- endif %}
         "addressCountry": "US"
       },
       "areaServed": [
