@@ -6,15 +6,21 @@
 {% include head.html %}
 </head>
 <body>
-
+<a class="skip-link" href="#main">Skip to content</a>
 {% include header.html %}
+<main id="main">
 {% include hero.html %}
+{% include problems.html %}
 {% include services.html %}
+{% include ai.html %}
 {% include process.html %}
+{% include testimonials.html %}
+{% include faq.html %}
+{% include areas.html %}
 {% include contact.html %}
+</main>
 {% include footer.html %}
 
-<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
-
+<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
 </body>
 </html>

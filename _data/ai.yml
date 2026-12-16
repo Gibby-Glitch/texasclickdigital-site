@@ -1,0 +1,19 @@
+# AI & automation services. Each one is a card in the "AI for your business" section.
+- icon: chat
+  title: AI website assistant
+  text: A chat assistant trained on your services, hours, and FAQs that answers customers around the clock and hands real leads to you.
+- icon: bolt
+  title: Instant lead follow-up
+  text: Every form, call-back request, or missed call gets a fast, personal reply by text or email, so new customers don't go to the next search result.
+- icon: calendar
+  title: Booking & scheduling
+  text: Let customers book, reschedule, and get reminders on their own, connected to the calendar you already use.
+- icon: flow
+  title: Workflow automation
+  text: Connect your tools and stop retyping the same data. Quotes, invoices, intake forms, and reports move on their own.
+- icon: search
+  title: AI search visibility
+  text: Structure your site and listings so AI answers in Google, ChatGPT, and other assistants can find, understand, and recommend your business.
+- icon: pen
+  title: AI-assisted content
+  text: Posts, emails, and page copy drafted faster with AI, then edited by a person so it still sounds like you.

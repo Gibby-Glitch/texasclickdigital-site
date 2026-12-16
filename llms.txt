@@ -1,0 +1,30 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# {{ site.title }}
+
+> {{ site.description | strip }}
+
+{{ site.business.legal_name }} is a digital agency based in {{ site.business.city }}, {{ site.business.region }}, serving small businesses across the Dallas-Fort Worth Metroplex: {{ site.business.areas | join: ", " }}.
+
+## Services
+
+{% for s in site.data.services %}- **{{ s.title }}**: {{ s.text }}
+{% endfor %}
+## AI & automation
+
+{% for s in site.data.ai %}- **{{ s.title }}**: {{ s.text }}
+{% endfor %}
+## How we work
+
+- Discovery call, then a clear scope and a flat price before any work starts.
+- The same team stays on the project from strategy through launch and ongoing support.
+- Every inquiry gets a reply within one business day.
+
+## Contact
+
+- Website: {{ '/' | absolute_url }}
+- Phone: {{ site.business.phone_display }}
+- Email: {{ site.business.email }}
+- Contact form: {{ '/#contact' | absolute_url }}

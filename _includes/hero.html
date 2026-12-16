@@ -1,36 +1,61 @@
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="wrap hero-inner">
-    <div class="hero-logo reveal">
-      <img src="{{ '/assets/img/logo-full.png' | relative_url }}" alt="Texas Click Digital">
+<section class="hero" aria-labelledby="hero-title">
+  <picture class="hero-bg" aria-hidden="true">
+    <source srcset="{{ '/assets/img/hero-bg.webp' | relative_url }}" type="image/webp">
+    <img src="{{ '/assets/img/hero-bg.jpg' | relative_url }}" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-logo reveal">
+        <picture>
+          <source srcset="{{ '/assets/img/logo-full-sm.webp' | relative_url }}" type="image/webp">
+          <img src="{{ '/assets/img/logo-full-sm.png' | relative_url }}" alt="Texas Click Digital" width="190" height="72">
+        </picture>
+      </div>
+      <div class="badge reveal">
+        <span class="tag">DFW</span>
+        <span class="loc">Web · Marketing · AI Automation</span>
+      </div>
+      <h1 id="hero-title" class="reveal">Websites, marketing &amp; AI <span class="accent">that work while you do.</span></h1>
+      <p class="lede reveal">Texas Click Digital builds fast websites, runs your marketing, and sets up practical AI that answers customers, follows up on leads, and handles the busywork for small businesses across Dallas-Fort Worth. No jargon. No runaround. Just results.</p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary">Get a Free Consultation</a>
+        <a href="#ai" class="btn btn-ghost">See What AI Can Do</a>
+      </div>
+      <ul class="hero-proof reveal" aria-label="Why businesses choose us">
+        <li><span class="stars" aria-hidden="true">★★★★★</span> Five-star client reviews</li>
+        <li>{% include icon.html name="check" %} Flat-price quotes</li>
+        <li>{% include icon.html name="check" %} Reply within one business day</li>
+      </ul>
     </div>
-    <div class="badge reveal">
-      <span class="tag">DFW</span>
-      <span class="loc">Denton, TX · Serving All of North Texas</span>
-    </div>
-    <h1 class="reveal">Your business, fully supported <span class="accent">front to back.</span></h1>
-    <p class="lede reveal">Texas Click Digital handles the whole picture — websites, apps, marketing, social, video, and brand — for businesses across the DFW Metroplex. No jargon. No runaround. Just results.</p>
-    <div class="hero-actions reveal">
-      <a href="#contact" class="btn btn-primary">Start Your Project</a>
-      <a href="#services" class="btn btn-ghost">See What We Do</a>
+
+    <div class="hero-demo reveal" aria-label="Example of an AI website assistant">
+      <div class="demo-window">
+        <div class="demo-bar"><span></span><span></span><span></span><em>Example: AI website assistant</em></div>
+        <div class="demo-body">
+          <div class="msg msg-user">Hi! Do you have any openings this Saturday morning?</div>
+          <div class="msg msg-bot"><strong>Assistant</strong>Yes, we have 9:00 and 10:30 open on Saturday. Want me to book one and text you a confirmation?</div>
+          <div class="msg msg-user">10:30 works. Thanks!</div>
+          <div class="msg msg-bot"><strong>Assistant</strong>You're booked for Saturday at 10:30. A confirmation text is on its way.</div>
+          <div class="demo-alert">{% include icon.html name="bolt" %}<span><strong>New booking</strong> sent to your phone and calendar</span></div>
+        </div>
+      </div>
     </div>
   </div>
 
   <div class="wrap">
-    <hr class="divider">
-    <div class="testi reveal">
-      <div class="testi-card">
-        <div class="stars" id="testiStars">★★★★★</div>
-        <p class="testi-quote" id="testiQuote">"Gibby at Texas Click Digital is professional, straightforward, and delivers on time. Updating and changing out sections is extremely easy — he makes the whole process smooth from start to finish."</p>
-        <div class="testi-who" id="testiWho"><strong>Jack K.</strong> <span>— Business Owner</span></div>
-      </div>
-      <div class="testi-controls">
-        <div class="testi-dots" id="testiDots"></div>
-        <div class="testi-arrows">
-          <button class="arrow-btn" id="prevBtn" aria-label="Previous testimonial">‹</button>
-          <button class="arrow-btn" id="nextBtn" aria-label="Next testimonial">›</button>
-        </div>
-      </div>
+    <ul class="stat-bar reveal">
+      <li><strong>24/7</strong><span>AI that answers customers after hours</span></li>
+      <li><strong>1 day</strong><span>Reply time on every inquiry</span></li>
+      <li><strong>Flat</strong><span>Price agreed before work starts</span></li>
+      <li><strong>1 team</strong><span>From strategy through launch &amp; support</span></li>
+    </ul>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      {%- for i in (1..2) %}
+      <span>Web Design</span><span>AI Chat Assistants</span><span>Local SEO</span><span>Lead Follow-Up Automation</span><span>Google Ads</span><span>Online Booking</span><span>Social Media</span><span>AI Search Visibility</span><span>Video</span><span>Branding</span><span>Custom Apps</span>
+      {%- endfor %}
     </div>
   </div>
 </section>

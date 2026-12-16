@@ -1,14 +1,23 @@
-<header>
+<header class="site-header">
   <div class="wrap nav">
-    <div class="brand"><img src="{{ '/assets/img/logo-icon.png' | relative_url }}" alt="Texas Click Digital logo"> TEXAS CLICK DIGITAL</div>
-    <nav class="links" id="navLinks">
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
-      <a href="#contact">Contact</a>
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Texas Click Digital home">
+      <picture>
+        <source srcset="{{ '/assets/img/logo-icon-sm.webp' | relative_url }}" type="image/webp">
+        <img src="{{ '/assets/img/logo-icon-sm.png' | relative_url }}" alt="" width="58" height="52">
+      </picture>
+      <span>Texas Click Digital</span>
+    </a>
+    <nav class="links" id="navLinks" aria-label="Main">
+      <a href="{{ '/#services' | relative_url }}">Services</a>
+      <a href="{{ '/#ai' | relative_url }}">AI &amp; Automation</a>
+      <a href="{{ '/#process' | relative_url }}">Process</a>
+      <a href="{{ '/#faq' | relative_url }}">FAQ</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
     </nav>
-    <div style="display:flex; align-items:center; gap:14px;">
-      <a href="#contact" class="btn btn-primary">Start Your Project</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <div class="nav-actions">
+      <a href="tel:{{ site.business.phone }}" class="nav-phone">{% include icon.html name="phone" %}<span>{{ site.business.phone_display }}</span></a>
+      <a href="{{ '/#contact' | relative_url }}" class="btn btn-primary btn-sm">Free Consultation</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
     </div>
   </div>
 </header>
