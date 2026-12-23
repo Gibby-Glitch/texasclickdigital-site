@@ -1,0 +1,32 @@
+{%- if site.newsletter.show -%}
+{%- assign nl = site.newsletter -%}
+{%- if nl.action contains "list-manage.com" -%}{%- assign nl_mailchimp = true -%}{%- else -%}{%- assign nl_mailchimp = false -%}{%- endif -%}
+{%- comment -%}
+  Email signup box. The address it posts to is set in _config.yml (newsletter.action).
+  Formspree: sent in the background, with a "New email signup" subject so it stands
+  apart from quote requests. Mailchimp: a normal form post that opens Mailchimp's own
+  confirmation page in a new tab (Mailchimp doesn't allow background posts).
+{%- endcomment -%}
+<section class="newsletter" aria-labelledby="newsletter-title">
+  <div class="newsletter-inner">
+    <div class="newsletter-copy">
+      <h4 id="newsletter-title">Get tips and offers</h4>
+      <p>Simple website, Google and marketing tips for small businesses, plus our seasonal specials. About once a month.</p>
+    </div>
+    <form id="newsletterForm" class="newsletter-form" action="{{ nl.action }}" method="POST"{% if nl_mailchimp %} target="_blank"{% else %} data-ajax="true"{% endif %}>
+      <div class="newsletter-row">
+        <label for="newsletter-email" class="sr-only">Email address</label>
+        <input id="newsletter-email" type="email" name="{% if nl_mailchimp %}EMAIL{% else %}email{% endif %}" required autocomplete="email" placeholder="you@email.com">
+        <button type="submit" class="btn btn-primary">Sign me up</button>
+      </div>
+      {%- unless nl_mailchimp %}
+      <input type="hidden" name="_subject" value="New email signup (tips and offers)">
+      <input type="hidden" name="form_type" value="Newsletter signup">
+      <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+      {%- endunless %}
+      <p class="newsletter-consent">By signing up, you agree to get emails from {{ site.title }}. We never share your address, and you can unsubscribe anytime.</p>
+      <p class="newsletter-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+{%- endif -%}

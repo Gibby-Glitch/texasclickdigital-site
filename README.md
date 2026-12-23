@@ -5,6 +5,7 @@ Built with Jekyll and published by GitHub Pages at https://www.texasclickdigital
 ## Where to edit
 
 - `_config.yml`: business name, phone, email, city, and service areas. These feed the page text, footer, Google structured data, and `llms.txt`.
+- `_config.yml` → `newsletter`: the "Get tips and offers" email signup in the footer. Paste your Mailchimp embedded form URL into `action` to send signups to Mailchimp instead of Formspree.
 - `_data/services.yml`: the service cards.
 - `_data/ai.yml`: the AI & automation cards.
 - `_data/faq.yml`: the FAQ (also used for Google FAQ structured data).
