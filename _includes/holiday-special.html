@@ -1,0 +1,37 @@
+{%- if site.holiday_special.show -%}
+{%- assign hs = site.holiday_special -%}
+<section class="holiday" id="holiday-special" aria-labelledby="holiday-title">
+  <div class="wrap holiday-grid">
+    <div class="holiday-copy reveal">
+      <span class="eyebrow-mono">CHRISTMAS &amp; NEW YEAR'S</span>
+      <h2 id="holiday-title">Holiday Website Special</h2>
+      <div class="holiday-price">
+        <strong>{{ hs.price }}</strong>
+        <span>A complete, working website plus SEO, local SEO and AEO setup.</span>
+      </div>
+      <ul class="holiday-list">
+        <li>{% include icon.html name="check" %}<span><strong>Up to 3 pages:</strong> Home, Services or Menu, and Contact. More pages if you need them.</span></li>
+        <li>{% include icon.html name="check" %}<span><strong>Mobile-friendly design</strong> with tap-to-call, directions and a contact form.</span></li>
+        <li>{% include icon.html name="check" %}<span><strong>Local SEO:</strong> Google Business Profile setup or cleanup, consistent name, address and phone, and local keywords.</span></li>
+        <li>{% include icon.html name="check" %}<span><strong>On-page SEO:</strong> page titles, descriptions, headings and business schema.</span></li>
+        <li>{% include icon.html name="check" %}<span><strong>AEO (answer engine optimization):</strong> FAQ-style content so Google and AI assistants can find and quote you.</span></li>
+        <li>{% include icon.html name="check" %}<span><strong>Hosting set up for your budget</strong> on WordPress, Wix or GitHub Pages.</span></li>
+      </ul>
+      <p class="holiday-note">Most agencies charge $1,500 to $2,000 for a 3-page site, plus setup and ongoing fees. Hosting and domain costs depend on the platform you choose.</p>
+      <div class="holiday-actions">
+        <a href="#contact" class="btn btn-primary" data-service="Holiday Website Special ({{ hs.price }})">Claim the {{ hs.price }} Special</a>
+        <a href="tel:{{ site.business.phone }}" class="btn btn-ghost">Call {{ site.business.phone_display }}</a>
+      </div>
+    </div>
+    <figure class="holiday-flyer reveal">
+      <a href="#contact" data-service="Holiday Website Special ({{ hs.price }})" aria-label="Claim the {{ hs.price }} holiday website special">
+        <picture>
+          <source srcset="{{ '/assets/img/holiday-special-flyer.webp' | relative_url }}" type="image/webp">
+          <img src="{{ '/assets/img/holiday-special-flyer.jpg' | relative_url }}" width="900" height="1165" loading="lazy" decoding="async"
+            alt="Texas Click Digital Christmas and New Year's Website Special flyer: a complete, working website plus SEO, local SEO and AEO setup for {{ hs.price }}. Includes up to 3 pages, mobile-friendly design, local SEO, on-page SEO, answer engine optimization, and hosting set up for your budget.">
+        </picture>
+      </a>
+    </figure>
+  </div>
+</section>
+{%- endif -%}

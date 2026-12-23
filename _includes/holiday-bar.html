@@ -1,0 +1,9 @@
+{%- if site.holiday_special.show -%}
+<div class="holiday-bar">
+  <div class="wrap holiday-bar-inner">
+    <span class="holiday-bar-tag">Holiday special</span>
+    <p>A complete website plus SEO setup for <strong>{{ site.holiday_special.price }}</strong>.</p>
+    <a href="{{ '/#holiday-special' | relative_url }}">See the offer <span aria-hidden="true">→</span></a>
+  </div>
+</div>
+{%- endif -%}
