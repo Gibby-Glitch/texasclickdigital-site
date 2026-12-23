@@ -182,3 +182,34 @@ if(quoteForm){
     setTimeout(() => { submitBtn.textContent = originalLabel; submitBtn.disabled = false; }, 4000);
   });
 }
+
+// Email signup — Formspree is posted in the background. A Mailchimp form posts
+// normally (opens Mailchimp's confirmation page), so it is left alone here.
+const newsletterForm = document.getElementById('newsletterForm');
+if(newsletterForm && newsletterForm.dataset.ajax === 'true'){
+  newsletterForm.addEventListener('submit', async function(e){
+    e.preventDefault();
+    const btn = newsletterForm.querySelector('button[type="submit"]');
+    const status = newsletterForm.querySelector('.newsletter-status');
+    const label = btn.textContent;
+    btn.textContent = 'Signing up…';
+    btn.disabled = true;
+    try {
+      const res = await fetch(newsletterForm.action, {
+        method: 'POST',
+        body: new FormData(newsletterForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      if(res.ok){
+        newsletterForm.reset();
+        status.textContent = "You're on the list. Thanks for signing up!";
+      } else {
+        status.textContent = 'Something went wrong. Please try again.';
+      }
+    } catch (err) {
+      status.textContent = 'Something went wrong. Please try again.';
+    }
+    btn.textContent = label;
+    btn.disabled = false;
+  });
+}

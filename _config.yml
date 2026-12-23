@@ -36,6 +36,21 @@ holiday_special:
   show: true
   price: "$700"
 
+# Email signup box ("Get tips and offers") at the bottom of every page.
+# Set show to false to hide it.
+#
+# action is where signups are sent. Right now they go to Formspree (the same
+# account as the contact form) with the subject "New email signup".
+#
+# TO SWITCH TO MAILCHIMP: in Mailchimp go to Audience > Signup forms >
+# Embedded forms, copy the URL inside action="..." from the code it gives you
+# (it looks like https://xxxx.us21.list-manage.com/subscribe/post?u=...&id=...)
+# and paste it below in place of the Formspree URL. Nothing else needs to change;
+# the form switches to Mailchimp's field names by itself.
+newsletter:
+  show: true
+  action: "https://formspree.io/f/mqpkzkjz"
+
 # Service pages live in _services/ and city pages in _areas/. Each file becomes
 # its own page (for example /services/web-design/ and /areas/lewisville-tx/).
 collections:
